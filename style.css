@@ -1,0 +1,36 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #ff61d8;
+  margin-top: 30px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background-color: #ffbac9;
+  border: 2px solid #ff006a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cell img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+#status {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
